@@ -18,7 +18,16 @@
  */
 
 // Core
-export { Agent, AgentConfig, RunResult, Message, Tool, Handoff, Guardrail, GuardrailResult } from './core/agent.js';
+export { 
+  Agent, 
+  AgentConfig, 
+  RunResult, 
+  Message, 
+  Tool, 
+  Handoff, 
+  Guardrail, 
+  GuardrailResult 
+} from './core/agent.js';
 export { AgentRunner, RunnerConfig, StreamEvent, StreamHandler } from './core/runner.js';
 export { ConversationMemory, MemoryConfig } from './core/memory.js';
 export { MultiAgentSystem, MultiAgentConfig } from './core/multi-agent.js';
@@ -32,7 +41,7 @@ export {
   ToolCollection,
 } from './tools/index.js';
 
-// Extensions
+// Extensions - Guardrails
 export {
   GuardrailConfig,
   InputGuardrail,
@@ -42,9 +51,30 @@ export {
   contentFilterGuardrail,
 } from './extensions/guardrails.js';
 
+// Extensions - Streaming
 export { Stream, StreamEvent, createStream, fromReadableStream } from './extensions/streaming.js';
 
-export { MCPClient, MCPServerConfig, MCPMultiClient } from './extensions/mcp.js';
+// Extensions - MCP
+export { MCPClient, MCPServerConfig, MCPMultiClient } from './extensions/mcp.ts';
+
+// Extensions - Human in the Loop
+export {
+  ApprovalAction,
+  ApprovalStatus,
+  ApprovalRequest,
+  ApprovalResult,
+  HumanProvider,
+  ConsoleHumanProvider,
+  CallbackHumanProvider,
+  ApprovalPolicy,
+  AgentWithHumanLoop,
+} from './extensions/human-in-the-loop.ts';
+
+// Extensions - Batch
+export { BatchRunner, BatchConfig, BatchResult } from './extensions/batch.ts';
+
+// Extensions - Persistence
+export { AgentPersistence, AgentSnapshot, AgentRegistry } from './extensions/persistence.ts';
 
 // Version
 export const VERSION = '0.1.0';
