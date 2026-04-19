@@ -1,0 +1,55 @@
+{
+  "name": "agent-sdk",
+  "version": "0.1.0",
+  "description": "A powerful TypeScript AI agent framework for Node.js — built-in agents, tools, handoffs, streaming, MCP, and more",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "bin": {
+    "agent-sdk": "./bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "test": "vitest",
+    "lint": "eslint src/**/*.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "openai",
+    "claude",
+    "anthropic",
+    "llm",
+    "gpt",
+    "typescript",
+    "nodejs",
+    "mcp",
+    "tools",
+    "agent-framework"
+  ],
+  "author": "hafeez-learn",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  },
+  "dependencies": {
+    "ai": "^2.2.0",
+    "zod": "^3.22.0",
+    " events": "^3.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
