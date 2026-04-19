@@ -166,6 +166,18 @@ src/
     └── mcp.ts         # MCP client
 ```
 
+## Testing
+
+```bash
+npm test
+```
+
+Tests use Vitest. Run in watch mode:
+
+```bash
+npm run test:watch
+```
+
 ## License
 
 MIT
